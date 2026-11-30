@@ -1,0 +1,23 @@
+{
+  "size": 64,
+  "ch": 64,
+  "ch_mult": "1,2,3,4",
+  "num_res_blocks": 2,
+  "attn_res": "16",
+  "dropout": 0.1,
+  "T": 1000,
+  "beta_start": 0.0001,
+  "beta_end": 0.02,
+  "batch": 64,
+  "lr": 0.0002,
+  "warmup": 1000,
+  "grad_clip": 1.0,
+  "ema": 0.9995,
+  "steps": 60000,
+  "log_every": 100,
+  "sample_every": 5000,
+  "ckpt_every": 2500,
+  "out": "runs/ddpm64",
+  "seed": 0,
+  "n_params": 20761923
+}

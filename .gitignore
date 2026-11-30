@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+cache/
+*.pt
+runs/logs/
+report/*.aux
+report/*.log
+report/*.out
+report/main.pdf
+HW#.pdf
+Homework_3
+report_overleaf.zip

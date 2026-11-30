@@ -1,0 +1,6 @@
+{
+  "real_half_vs_half_fid": 9.105180664751742,
+  "real_half_vs_half_fid_softmax1000": 0.005259930949499031,
+  "n_per_half": 2589,
+  "real_is": 3.0147099253234515
+}
